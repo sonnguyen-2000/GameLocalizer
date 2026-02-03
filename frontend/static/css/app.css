@@ -1,0 +1,140 @@
+:root{
+  --bg: #070B14;
+  --txt:#C9D4EA;
+  --muted:#7C8AAE;
+  --shadow2: 0 10px 30px rgba(0,0,0,.35);
+}
+
+body{
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(79,70,229,.25), transparent 55%),
+    radial-gradient(900px 500px at 90% 0%, rgba(34,211,238,.18), transparent 60%),
+    radial-gradient(900px 650px at 50% 120%, rgba(16,185,129,.12), transparent 60%),
+    var(--bg);
+  color: var(--txt);
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+.font-code{ font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+::-webkit-scrollbar{ width: 8px; height: 8px; }
+::-webkit-scrollbar-track{ background: rgba(255,255,255,0.03); }
+::-webkit-scrollbar-thumb{ background: rgba(124,138,174,.25); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover{ background: rgba(124,138,174,.38); }
+
+.glass{
+  background: linear-gradient(180deg, rgba(15,26,51,.88), rgba(11,18,34,.88));
+  border: 1px solid rgba(30,42,68,.85);
+  box-shadow: var(--shadow2);
+  backdrop-filter: blur(10px);
+}
+
+.chip{
+  border: 1px solid rgba(34,49,82,.9);
+  background: rgba(13,22,42,.9);
+}
+
+.btn{
+  border: 1px solid rgba(34,49,82,.9);
+  background: rgba(13,22,42,.9);
+  color: var(--txt);
+  transition: .15s transform, .15s filter, .15s background;
+}
+.btn:hover{ filter: brightness(1.07); transform: translateY(-1px); }
+.btn:active{ transform: translateY(0px); filter: brightness(.98); }
+
+.btn-primary{
+  border: 1px solid rgba(79,70,229,.55);
+  background: linear-gradient(135deg, rgba(79,70,229,.95), rgba(34,211,238,.20));
+  box-shadow: 0 12px 30px rgba(79,70,229,.20);
+}
+.btn-success{
+  border: 1px solid rgba(16,185,129,.55);
+  background: linear-gradient(135deg, rgba(16,185,129,.95), rgba(34,211,238,.15));
+  box-shadow: 0 12px 30px rgba(16,185,129,.18);
+}
+.btn-amber{
+  border: 1px solid rgba(245,158,11,.55);
+  background: linear-gradient(135deg, rgba(245,158,11,.95), rgba(239,68,68,.10));
+  box-shadow: 0 12px 30px rgba(245,158,11,.14);
+}
+.btn-danger{
+  border: 1px solid rgba(239,68,68,.55);
+  background: linear-gradient(135deg, rgba(239,68,68,.95), rgba(79,70,229,.10));
+  box-shadow: 0 12px 30px rgba(239,68,68,.14);
+}
+
+.input{
+  background: rgba(13,22,42,.85);
+  border: 1px solid rgba(34,49,82,.9);
+  color: var(--txt);
+  outline: none;
+  transition: .15s border-color, .15s box-shadow, .15s background;
+}
+.input:focus{
+  border-color: rgba(79,70,229,.75);
+  box-shadow: 0 0 0 3px rgba(79,70,229,.18);
+  background: rgba(13,22,42,.95);
+}
+
+.row-card{
+  background: linear-gradient(180deg, rgba(13,22,42,.92), rgba(11,18,34,.92));
+  border: 1px solid rgba(30,42,68,.85);
+  box-shadow: 0 10px 25px rgba(0,0,0,.25);
+  transition: .15s border-color, .15s transform, .15s background;
+}
+.row-card:hover{
+  border-color: rgba(79,70,229,.35);
+  transform: translateY(-1px);
+  background: linear-gradient(180deg, rgba(15,26,51,.95), rgba(11,18,34,.92));
+}
+
+.badge{
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgba(34,49,82,.9);
+  background: rgba(13,22,42,.8);
+  color: var(--muted);
+}
+.badge-ok{
+  border-color: rgba(16,185,129,.35);
+  background: rgba(16,185,129,.08);
+  color: #34d399;
+}
+.badge-err{
+  border-color: rgba(239,68,68,.35);
+  background: rgba(239,68,68,.08);
+  color: #f87171;
+}
+.badge-info{
+  border-color: rgba(34,211,238,.35);
+  background: rgba(34,211,238,.08);
+  color: #67e8f9;
+}
+.softline{ border-color: rgba(30,42,68,.8); }
+.aside-shadow{ box-shadow: 14px 0 40px rgba(0,0,0,.35); }
+.hint{
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+/* ✅ FORCE RAW text to be top-left always */
+.raw-box{
+  width:100%;
+  min-height:46px;
+  display:block;
+  text-align:left !important;
+  vertical-align: top !important;
+  align-items:flex-start !important;
+  justify-content:flex-start !important;
+  line-height:1.6;
+}
